@@ -1,17 +1,17 @@
 class Stcli < Formula
   desc "Operate network equipment in plain English over your own SSH session"
   homepage "https://github.com/super-trace/stcli-releases"
-  url "https://github.com/super-trace/stcli-releases/releases/download/v2026.11.19.2/stcli_2026.11.19.2_darwin_universal.tar.gz"
-  sha256 "a789186dc5fac8210e5f7e20923a94ec026db6217ab8f3c3eda7268082b7a2aa"
+  url "https://github.com/super-trace/stcli-releases/releases/download/v2026.11.27/stcli_2026.11.27_darwin_universal.tar.gz"
+  sha256 "11ca598bebe8423cd208be11d634982f5df558c5cf45d4e617fa74552520c32e"
 
   on_linux do
     on_intel do
-      url "https://github.com/super-trace/stcli-releases/releases/download/v2026.11.19.2/stcli_2026.11.19.2_linux_amd64.tar.gz"
-      sha256 "fb661f24bcdc679d6c09a078e09a3830f8966e72bae138ae81c5321b01b6ce7b"
+      url "https://github.com/super-trace/stcli-releases/releases/download/v2026.11.27/stcli_2026.11.27_linux_amd64.tar.gz"
+      sha256 "017591bab30032ba7125e4f4e3487351ed10f84baaeccf035320bbe37236ba87"
     end
     on_arm do
-      url "https://github.com/super-trace/stcli-releases/releases/download/v2026.11.19.2/stcli_2026.11.19.2_linux_arm64.tar.gz"
-      sha256 "c6c00248adbc2a8273886e5540ee3f6f8aee98a84bfe2d68f8397bbe01998539"
+      url "https://github.com/super-trace/stcli-releases/releases/download/v2026.11.27/stcli_2026.11.27_linux_arm64.tar.gz"
+      sha256 "b678d044c7bc0c1f9189f474712a5223598607ebf0d06d19ed6f5ccdde3c7e25"
     end
   end
 
